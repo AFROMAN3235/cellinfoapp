@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="1">
+
+        <Button
+            android:id="@+id/Calculator"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Калькулятор" />
+
+        <Button
+            android:id="@+id/MP3player"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MP3 Плеер" />
+
+        <Button
+            android:id="@+id/ClientServer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Client Server" />
+
+        <Button
+            android:id="@+id/Location"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Локатор" />
+
+    </GridLayout>
+
+</LinearLayout>

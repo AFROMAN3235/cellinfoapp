@@ -9,8 +9,7 @@ server_socket.bind(('localhost', 12345))
 
 server_socket.listen(1)
     
-print("Сервер запущен и ожидает подключений...")
-    
+print("Сервер запущен и ожидает подключений....")
 
 client_socket, client_address = server_socket.accept()
 print(f"Подключение установлено с {client_address}")
